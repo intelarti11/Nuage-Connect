@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "nuage-connect": {
+      "command": "/CHEMIN/ABSOLU/vers/.venv/bin/python",
+      "args": [
+        "-m",
+        "nuage_connect"
+      ],
+      "env": {
+        "NUAGE_ENV_FILE": "/CHEMIN/ABSOLU/vers/Nuage-Connect/.env"
+      }
+    }
+  }
+}
