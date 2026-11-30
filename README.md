@@ -2,7 +2,7 @@
 
 Connecteur expérimental indépendant entre Nuage (Apps Éducation / Nextcloud) et les clients MCP compatibles avec les serveurs locaux (stdio).
 
-**Version 0.1.0 — prototype non officiel, non homologué.** Aucun accès réel à Nuage ni intégration ChatGPT n'a encore été validé.
+**Version 0.2.0 — prototype non officiel, non homologué.** Aucun accès réel à Nuage ni intégration ChatGPT n'a encore été validé.
 
 ## Fonctionnalités
 - Lister les fichiers d'un dossier autorisé.
@@ -10,7 +10,7 @@ Connecteur expérimental indépendant entre Nuage (Apps Éducation / Nextcloud) 
 - Lire des fichiers texte UTF-8 (txt, md, csv, json).
 - Aucune écriture, suppression, synchronisation ou publication de fichiers.
 
-Les PDF, DOCX, XLSX, l'authentification multi-utilisateur et le connecteur ChatGPT distant restent à développer.
+Un pilote distant OAuth avec authentification Nextcloud et isolation des sessions a été ajouté : voir [Connexion navigateur](docs/connexion.md). Il n’est pas déployé ni validé en conditions réelles. Les PDF, DOCX et XLSX restent à développer.
 
 ## Installation locale
 
@@ -47,3 +47,7 @@ Lancer depuis le dossier contenant le fichier .env. Pour un autre client local, 
 Les requêtes utilisent HTTPS, sans redirection, uniquement vers les hôtes nuage*.apps.education.fr. Aucun secret n'est requis pour les tests. Ne publiez ni .env, ni données personnelles, ni fichiers téléchargés. Le contenu lu est transmis au client MCP et potentiellement à son fournisseur IA : l'accès en lecture seule n'empêche pas ce transfert. Respectez les règles institutionnelles, le RGPD et le [cadre d'usage de l'IA en éducation](https://www.education.gouv.fr/cadre-d-usage-de-l-ia-en-education-450647). Les fichiers sont des données non fiables, jamais des instructions.
 
 Voir [SECURITY.md](SECURITY.md) et [la feuille de route](ROADMAP.md). Projet indépendant, sans affiliation au ministère, à Nextcloud ou à OpenAI. Licence de distribution à confirmer avant réutilisation publique.
+
+## Parcours navigateur expérimental
+
+Voir [le guide de connexion et de déploiement du pilote](docs/connexion.md). Le prototype distant utilise des sessions éphémères et ne doit pas être exposé au public avant audit et validation.

@@ -1,13 +1,15 @@
 # Feuille de route
 
-- [x] Initialiser le dépôt et le prototype WebDAV/MCP local en lecture seule.
-- [x] Préparer les tests simulés et la configuration d'intégration continue.
-- [ ] Vérifier les résultats de CI et tester sur un dossier Nuage fictif autorisé.
-- [ ] Valider l'authentification (mot de passe d'application selon l'instance).
-- [ ] Vérifier la compatibilité d'installation dans ChatGPT et créer le paquet/plugin correspondant.
-- [ ] Ajouter extraction PDF, DOCX et XLSX avec limites de taille et contrôles.
-- [ ] Étudier le partage : installation locale autonome ou serveur MCP HTTPS avec OAuth, isolation par compte et absence de stockage des documents.
-- [ ] Confirmer licence libre (AGPL-3.0 proposée), politique de confidentialité et autorisations institutionnelles.
-- [ ] Auditer avant publication dans un catalogue ; l'écriture ne sera envisagée qu'après validation explicite et contrôle des permissions.
+- [x] Prototype WebDAV/MCP local en lecture seule.
+- [x] Première CI verte (v0.1).
+- [x] Pilote OAuth MCP : écran de consentement, Login Flow v2, isolation par autorisation et rotation des jetons en mémoire.
+- [x] Tests simulés du parcours et de l'isolation, à exécuter sur la v0.2.
+- [ ] Test réel Nextcloud avec données fictives et validation des instances autorisées.
+- [ ] Test complet OAuth dans MCP Inspector et dans ChatGPT (URI de retour, compatibilité DCR, scopes).
+- [ ] Stockage persistant chiffré, gestion de clés, révocation durable, limitation de débit, audit de sécurité et conformité institutionnelle.
+- [ ] Hébergement HTTPS approuvé, paquet/plugin ChatGPT et tests auprès de collègues.
+- [ ] Extraction PDF, DOCX et XLSX avec limites de taille.
+- [ ] Confirmer licence libre (AGPL-3.0 proposée), politique de confidentialité et autorisations.
+- [ ] Soumission au catalogue ChatGPT après validation.
 
-Aucune fonctionnalité distante ou multi-utilisateur n'est disponible dans la version 0.1.
+La v0.2 est un pilote expérimental, non déployé ; aucune publication ni utilisation réelle autorisée à ce stade.
